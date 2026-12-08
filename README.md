@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # users_api
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# users-app-flutter
+>>>>>>> ede1bb8e3fefed82f1a408126b5f05d0de950068
